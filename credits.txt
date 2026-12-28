@@ -1,0 +1,3 @@
+Poly Haven CC0: pine_tree_01, shrub_01, boulder_01, table_mountain_1_puresky, asphalt_06, rocky_terrain_03, rocky_terrain. https://polyhaven.com/license
+Three.js MIT (c) 2010-2025 three.js authors. https://threejs.org
+MakeHuman CC0. http://www.makehumancommunity.org/
